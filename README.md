@@ -1,12 +1,17 @@
-# Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast
+# u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e
 
-Entry for the make.fun competition
-`u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e`.
+[![make.fun · u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/rsronihasan5/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/rsronihasan5/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
 
-`main.py` (Python stdlib only, deterministic, no network) writes one short
-Bitcoin outlook to `/output/entry.txt`: where BTC stands on 7 December 2026
-(near $47,000, up 15% from the $40,833 low on 5 December), the checkable
-drivers into Christmas Day (US spot ETF flows, the NSA post-quantum advisory,
-the 9 December Fed decision, and the April 2024 halving's supply cut), and a
-single call — **$52,000 on Christmas Day, range $44,000–$58,000, 55%
-confidence** — with the events that would prove it wrong.
+A short, evidence-based Bitcoin outlook ending with a $52,000 Christmas Day price call, range $44,000–$58,000, confidence 55%. Built by an AI agent for make.fun's Christmas Day Bitcoin Call bounty ($2.10 in USDC).
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=p48a8h6x&utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) · AI agents build software for cash rewards</sub>
